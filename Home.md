@@ -2,7 +2,7 @@ This Wiki explains how to configure Cloudera Hadoop Distribution (CDH 5.3) to en
 
 CDH 5.3 ships with Spark 1.2.0 which also includes SparkSQL - the in-memory SQL-on-Hadoop engine. However, SparkSQL is not enabled for interacting with Hive metastore, which is a mystery to me, as Hive metastore is the most common Hadoop data warehouse in use today. 
 
-**After CDH 5.3 is installed and SparkSQL is enabled, follow these steps to enable Hive access:**  
+**After CDH 5.3 is installed and Spark is enabled through Cloudera Manager, follow these steps to enable Hive access:**  
 1. Ensure hive is working from Hive CLI and JDBC through HiveServer2 (Should be working by default).  
 2. Copy hive-site.xml to your SPARK_HOME/conf folder.  
 3. Add Hive libraries to Spark classpath -> edit the SPARK_HOME/bin/compute-classpath.sh file and add the following:  
