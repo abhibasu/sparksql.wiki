@@ -5,7 +5,7 @@ CDH 5.3 ships with Spark 1.2.0 which also includes SparkSQL - the in-memory SQL-
 After CDH 5.3 is installed and SparkSQL is enabled, follow these steps to enable Hive access:
 1. Ensure hive is working from Hive CLI and JDBC through HiveServer2 (Should be working by default).
 2. Copy hive-site.xml to your SPARK_HOME/conf folder.
-3. Add Hive libraries to Spark classpath -> edit the SPARK_HOME/bin/compute-classpath.sh file and add the following:
+3. Add Hive libraries to Spark classpath -> edit the SPARK_HOME/bin/compute-classpath.sh file and add the following:  
 CLASSPATH="$CLASSPATH:/opt/cloudera/parcels/CDH-5.3.0-1.cdh5.3.0.p0.30/lib/hive/lib/*"   (CDH specific example, use your hive lib location).
 4. Restart the Spark cluster for everything to take effect.
 
