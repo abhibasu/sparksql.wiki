@@ -9,13 +9,13 @@ After CDH 5.3 is installed and SparkSQL is enabled, follow these steps to enable
     CLASSPATH="$CLASSPATH:/opt/cloudera/parcels/CDH-5.3.0-1.cdh5.3.0.p0.30/lib/hive/lib/*"   (CDH specific example, use your hive lib location).  
 4. Restart the Spark cluster for everything to take effect.
 
-TESTING:  
-1. Run Hive CLI and create a table:  
-    CREATE TABLE TEST(id int, desc string);  
-    SHOW TABLES; (to verify)
+TESTING:    
+1. Run Hive CLI and create a table:    
+    CREATE TABLE TEST(id int, desc string);    
+    SHOW TABLES; (to verify)  
 
-2. Run SparkSQL CLI (SPARK_HOME/bin/spark-sql):
-   SHOW TABLES;
+2. Run SparkSQL CLI (SPARK_HOME/bin/spark-sql):  
+   SHOW TABLES;  
    SELECT COUNT(*) from TEST;
 
 Now you are setup to use SparkSQL through the CLI or from spark shells (Python and Scala). See here for more documentation on SparkSQL - http://spark.apache.org/docs/1.2.1/sql-programming-guide.html
