@@ -12,7 +12,8 @@ CDH 5.3 ships with Spark 1.2.0 which also includes SparkSQL - the in-memory SQL-
 **TESTING:**    
 1. Run Hive CLI and create a table:    
     CREATE TABLE TEST(id int, desc string);    
-    SHOW TABLES; (to verify)
+    SHOW TABLES; (to verify)  
+
 2. Run SparkSQL CLI (SPARK_HOME/bin/spark-sql):  
    SHOW TABLES;  
    SELECT COUNT(*) from TEST;
